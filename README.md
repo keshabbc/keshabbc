@@ -204,19 +204,19 @@ Kathmandu, Nepal
 <img src="https://img.shields.io/badge/🌐 Portfolio-Visit-blue?style=for-the-badge"/>
 </a>
 
-<a href="https://www.linkedin.com/in/keshab-bc-b77341369/">
+<a href="https://www.linkedin.com/in/lostcoder/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://www.facebook.com/lostcoder1">
+<a href="https://www.facebook.com/lostcoder1.1">
 <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook"/>
 </a>
 
-<a href="https://www.instagram.com/lostcoder1/">
+<a href="https://www.instagram.com/keshabbc.com.np/">
 <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/>
 </a>
 
-<a href="https://www.tiktok.com/@lostcoder1.1">
+<a href="https://www.tiktok.com/@keshabbc.com.np">
 <img src="https://img.shields.io/badge/TikTok-Follow-black?style=for-the-badge&logo=tiktok"/>
 </a>
 
